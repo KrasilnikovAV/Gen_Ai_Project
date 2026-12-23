@@ -1,0 +1,91 @@
+{
+  "model": "smolvlm:500m",
+  "prompt": "Если на фото готовое блюдо, определи его и предложи один вероятный рецепт именно этого блюда. Если на фото отдельные продукты, предложи один рецепт из них. Отдели видимые ингредиенты от предполагаемых. Укажи количество ингредиентов, время и шаги приготовления. Ответь на русском языке. Дай один краткий рецепт до 180 слов без дополнительных вариантов и повторов.",
+  "warmup_prompt": "Назови блюдо одним словом.",
+  "warmup": {
+    "text": " Гусить, чтобы не приветствовать игру.",
+    "done_reason": "stop",
+    "load_duration": 6302837100,
+    "eval_count": 30,
+    "eval_duration": 974992700,
+    "decode_count": 29,
+    "size": 1044948480,
+    "size_vram": 1044948480,
+    "memory_source": "PyTorch CUDA allocated",
+    "total_duration": 8090494400,
+    "elapsed_s": 8.093476899899542,
+    "photo": "burger"
+  },
+  "runs": [
+    {
+      "text": " This image shows a plate on which there is some food. The food consists of noodles and tomatoes. There are also some leafy vegetables in the plate. A fork is placed on top of the food.",
+      "done_reason": "stop",
+      "load_duration": 0,
+      "eval_count": 41,
+      "eval_duration": 1454294200,
+      "decode_count": 40,
+      "size": 1044948480,
+      "size_vram": 1044948480,
+      "memory_source": "PyTorch CUDA allocated",
+      "total_duration": 1847397400,
+      "elapsed_s": 1.8496167999692261,
+      "photo": "spaghetti"
+    },
+    {
+      "text": " В фото находится теперь полученная игру материала, которая представляет блюдо, которое стоит стартиться. Блюдо, которое находится на фото, является абсолютно проще загадками игры. После этой фото, находится игру материала, на которой стоит стартиться подругие блюдо. На вас предоставлено одний рецепт, а теперь не дополнительный рецепт. Где вы можете приобреститься ингредиенты? Также, рецепты до 180 слов - это часть игры стоит стартиться после всех игроков. Отмечай это рецепт при этом будет проще количество ингредиентов, время и шаги приготовления.",
+      "done_reason": "stop",
+      "load_duration": 0,
+      "eval_count": 417,
+      "eval_duration": 14472098500,
+      "decode_count": 416,
+      "size": 1044948480,
+      "size_vram": 1044948480,
+      "memory_source": "PyTorch CUDA allocated",
+      "total_duration": 14858281600,
+      "elapsed_s": 14.862139999982901,
+      "photo": "pizza"
+    },
+    {
+      "text": " В ряде маленькие блюда выглядит виной. На ряде не только продукты, а ингредиенты их напряжения. Приготовленные ингредиенты имеют 290 слабое значения и 5 слабое показатlья медицинского предоставления в определении стоимости и стоимость блюд. Затем виной приготовлено на 4 рубежи, чем делительные ингредиенты, чем маленьких блюд.",
+      "done_reason": "stop",
+      "load_duration": 0,
+      "eval_count": 245,
+      "eval_duration": 8468997400,
+      "decode_count": 244,
+      "size": 1044948480,
+      "size_vram": 1044948480,
+      "memory_source": "PyTorch CUDA allocated",
+      "total_duration": 8889470500,
+      "elapsed_s": 8.892544099944644,
+      "photo": "rolls"
+    },
+    {
+      "text": " This plate contains a stack of pancakes topped with strawberries and strawberry syrup, along with a sprig of mint and a slice of peach. A small cup filled with vanilla ice cream sits beside the plate on its right.",
+      "done_reason": "stop",
+      "load_duration": 0,
+      "eval_count": 44,
+      "eval_duration": 1524635800,
+      "decode_count": 43,
+      "size": 1044948480,
+      "size_vram": 1044948480,
+      "memory_source": "PyTorch CUDA allocated",
+      "total_duration": 1932590000,
+      "elapsed_s": 1.9352924999548122,
+      "photo": "pancakes"
+    },
+    {
+      "text": " В ряде маленькие блюда выбирается там более 600 слова и замедливается на фото и стоящими вниманиями рецептуру. Примерно, продукты и их исходные строй анализаются смелыми и производительными обеспечений. Таким образом, находимо 3 там блюди, что предлагают источники предложения тебе. Это выглядит практически полезным для сказательства в русском языке.",
+      "done_reason": "stop",
+      "load_duration": 0,
+      "eval_count": 266,
+      "eval_duration": 9414817000,
+      "decode_count": 265,
+      "size": 1044948480,
+      "size_vram": 1044948480,
+      "memory_source": "PyTorch CUDA allocated",
+      "total_duration": 9886388600,
+      "elapsed_s": 9.889262199983932,
+      "photo": "burger"
+    }
+  ]
+}

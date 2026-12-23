@@ -1,0 +1,79 @@
+{
+  "model": "moondream:1.8b",
+  "prompt": "Если на фото готовое блюдо, определи его и предложи один вероятный рецепт именно этого блюда. Если на фото отдельные продукты, предложи один рецепт из них. Отдели видимые ингредиенты от предполагаемых. Укажи количество ингредиентов, время и шаги приготовления. Ответь на русском языке. Дай один краткий рецепт до 180 слов без дополнительных вариантов и повторов.",
+  "warmup_prompt": "Назови блюдо одним словом.",
+  "warmup": {
+    "text": "регулярный",
+    "done_reason": "stop",
+    "total_duration": 26839257500,
+    "load_duration": 15338368500,
+    "eval_count": 13,
+    "eval_duration": 7210150000,
+    "size": 1238515055,
+    "size_vram": 1238515055,
+    "elapsed_s": 26.928541200002655,
+    "photo": "burger"
+  },
+  "runs": [
+    {
+      "text": "",
+      "done_reason": "stop",
+      "total_duration": 150776700,
+      "load_duration": 3101400,
+      "eval_count": 1,
+      "eval_duration": 1000,
+      "size": 1238515055,
+      "size_vram": 1238515055,
+      "elapsed_s": 0.1802428999217227,
+      "photo": "spaghetti"
+    },
+    {
+      "text": "это количество ингредиентов, время и шаги приготовления.",
+      "done_reason": "stop",
+      "total_duration": 334210800,
+      "load_duration": 4163600,
+      "eval_count": 63,
+      "eval_duration": 169294000,
+      "size": 1238515055,
+      "size_vram": 1238515055,
+      "elapsed_s": 0.42965100007131696,
+      "photo": "pizza"
+    },
+    {
+      "text": "укажи количество ингредиентов, время и шаги приготовления.",
+      "done_reason": "stop",
+      "total_duration": 339332400,
+      "load_duration": 11353000,
+      "eval_count": 65,
+      "eval_duration": 173363000,
+      "size": 1238515055,
+      "size_vram": 1238515055,
+      "elapsed_s": 0.40414599992800504,
+      "photo": "rolls"
+    },
+    {
+      "text": "укажи количество ингредиентов, время и шаги приготовления.",
+      "done_reason": "stop",
+      "total_duration": 333376100,
+      "load_duration": 3111500,
+      "eval_count": 65,
+      "eval_duration": 175522000,
+      "size": 1238515055,
+      "size_vram": 1238515055,
+      "elapsed_s": 0.4161484999349341,
+      "photo": "pancakes"
+    },
+    {
+      "text": "эксперимента (0)",
+      "done_reason": "stop",
+      "total_duration": 165295200,
+      "load_duration": 3090100,
+      "eval_count": 18,
+      "eval_duration": 48535000,
+      "size": 1238515055,
+      "size_vram": 1238515055,
+      "elapsed_s": 0.22993190004490316,
+      "photo": "burger"
+    }
+  ]
+}

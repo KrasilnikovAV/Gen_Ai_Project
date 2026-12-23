@@ -1,0 +1,79 @@
+{
+  "model": "qwen3.5:2b",
+  "prompt": "What dish is in the image? Answer with the dish name only, in English.",
+  "warmup_prompt": "Назови блюдо одним словом.",
+  "warmup": {
+    "text": "бургер с фриз",
+    "done_reason": "stop",
+    "total_duration": 279276900,
+    "load_duration": 3239300,
+    "eval_count": 6,
+    "eval_duration": 26803000,
+    "size": 2360365545,
+    "size_vram": 2360365545,
+    "elapsed_s": 0.31410499999765307,
+    "photo": "burger"
+  },
+  "runs": [
+    {
+      "text": " pasta salad",
+      "done_reason": "stop",
+      "total_duration": 269158500,
+      "load_duration": 3082800,
+      "eval_count": 3,
+      "eval_duration": 12109000,
+      "size": 2360365545,
+      "size_vram": 2360365545,
+      "elapsed_s": 0.3171293999766931,
+      "photo": "spaghetti"
+    },
+    {
+      "text": " pizza",
+      "done_reason": "stop",
+      "total_duration": 312422400,
+      "load_duration": 3581500,
+      "eval_count": 2,
+      "eval_duration": 6251000,
+      "size": 2360365545,
+      "size_vram": 2360365545,
+      "elapsed_s": 0.38366819999646395,
+      "photo": "pizza"
+    },
+    {
+      "text": " sushi rolls",
+      "done_reason": "stop",
+      "total_duration": 277757500,
+      "load_duration": 3635400,
+      "eval_count": 3,
+      "eval_duration": 12033000,
+      "size": 2360365545,
+      "size_vram": 2360365545,
+      "elapsed_s": 0.3147433999693021,
+      "photo": "rolls"
+    },
+    {
+      "text": " pancakes",
+      "done_reason": "stop",
+      "total_duration": 252074400,
+      "load_duration": 3077000,
+      "eval_count": 2,
+      "eval_duration": 6533000,
+      "size": 2360365545,
+      "size_vram": 2360365545,
+      "elapsed_s": 0.30125709995627403,
+      "photo": "pancakes"
+    },
+    {
+      "text": " burger and fries",
+      "done_reason": "stop",
+      "total_duration": 284108400,
+      "load_duration": 3870500,
+      "eval_count": 4,
+      "eval_duration": 16634000,
+      "size": 2360365545,
+      "size_vram": 2360365545,
+      "elapsed_s": 0.33493219991214573,
+      "photo": "burger"
+    }
+  ]
+}

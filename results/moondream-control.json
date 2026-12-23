@@ -1,0 +1,66 @@
+{
+  "model": "moondream:1.8b",
+  "prompt": "What is this food?",
+  "runs": [
+    {
+      "text": "\n This image shows a plate of spaghetti with various toppings. The noodles are long and tangled, suggesting that they have been cooked al dente. The dish appears to be topped with tomatoes, basil leaves, and cheese, giving it an appetizing look. A fork is being used to pick up some of the spaghetti and tomato sauce from the plate, indicating that someone has started eating or preparing this delicious meal.\n \nThe combination of pasta with fresh ingredients like tomatoes and basil creates a visually appealing dish, which can be enjoyed as both a main course and an appetizer.",
+      "done_reason": "stop",
+      "total_duration": 552606900,
+      "load_duration": 5224500,
+      "eval_count": 118,
+      "eval_duration": 401820000,
+      "size": 1238515055,
+      "size_vram": 1238515055,
+      "elapsed_s": 0.6272859000600874,
+      "photo": "spaghetti"
+    },
+    {
+      "text": "\nThe image shows a delicious pizza sitting on top of a wooden cutting board. The pizza has been cut into pieces, and there are many pepperoni slices scattered across it. It appears to be a mouth-watering meal with the perfect combination of cheese and pepperoni toppings for those who love meaty flavors in their food.\n\nThe wooden cutting board adds an authentic touch to the presentation, making the pizza even more appealing. The scene seems to be set on a dining table or countertop where someone can enjoy this scrumptious meal with friends or family.",
+      "done_reason": "stop",
+      "total_duration": 383321000,
+      "load_duration": 4771900,
+      "eval_count": 117,
+      "eval_duration": 291650000,
+      "size": 1238515055,
+      "size_vram": 1238515055,
+      "elapsed_s": 0.4224008999299258,
+      "photo": "pizza"
+    },
+    {
+      "text": "\n This food item is a type of sushi roll, which typically consists of vinegared rice and various ingredients like raw fish or vegetables. In the image, there are nine sushi rolls on a white plate, each with different fillings such as avocado slices, carrots, cucumbers, and more. The sushi rolls appear to be well-prepared and visually appealing, ready to be enjoyed by someone who appreciates Japanese cuisine.\n\nThe plate is placed on a dining table, accompanied by chopsticks for easy consumption of the sushi rolls.",
+      "done_reason": "stop",
+      "total_duration": 366693300,
+      "load_duration": 5292900,
+      "eval_count": 110,
+      "eval_duration": 274293000,
+      "size": 1238515055,
+      "size_vram": 1238515055,
+      "elapsed_s": 0.43919299996923655,
+      "photo": "rolls"
+    },
+    {
+      "text": "\n This food item is a stack of pancakes.",
+      "done_reason": "stop",
+      "total_duration": 112817400,
+      "load_duration": 3636300,
+      "eval_count": 11,
+      "eval_duration": 25227000,
+      "size": 1238515055,
+      "size_vram": 1238515055,
+      "elapsed_s": 0.1526566999964416,
+      "photo": "pancakes"
+    },
+    {
+      "text": "\n This food item is a hamburger, which consists of a bun placed on top of a patty. It is accompanied by french fries or potato wedges as a side dish.",
+      "done_reason": "stop",
+      "total_duration": 178046100,
+      "load_duration": 3611400,
+      "eval_count": 38,
+      "eval_duration": 93556000,
+      "size": 1238515055,
+      "size_vram": 1238515055,
+      "elapsed_s": 0.2736504999920726,
+      "photo": "burger"
+    }
+  ]
+}

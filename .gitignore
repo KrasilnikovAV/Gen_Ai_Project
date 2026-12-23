@@ -1,0 +1,72 @@
+# Настройки, переменные окружения и рабочие файлы
+/.ollama-dir
+/.local/
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python, Jupyter и временные файлы
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+*.log
+*.tmp
+*.bak
+*~
+
+# Данные и кэш подготовки
+/.recipe-source-cache/
+/recipe-source-cache/
+/dataset/
+/dataset-*/
+!/dataset-no-povarenok/
+/dataset-no-povarenok/*
+!/dataset-no-povarenok/README.md
+!/dataset-no-povarenok/stats.json
+
+# Локальные модели, чекпоинты и артефакты обучения
+/.model-cache/
+/.cache/
+/hf/
+/hf-training/
+/models/
+/ollama/
+/runs/
+/logs/
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.ckpt
+*.bin
+
+# Сохранённые экспериментальные отчёты публикуются по списку
+/results/*
+!/results/README.md
+!/results/coursework_base_model_comparison.json
+!/results/moondream-control.json
+!/results/identify/
+/results/identify/*
+!/results/identify/*.json
+!/results/identify/summary.csv
+!/results/size-test/
+/results/size-test/*
+!/results/size-test/*.json
+!/results/size-test/summary.csv
+
+# Презентации и временные файлы Office
+*.pptx
+~$*

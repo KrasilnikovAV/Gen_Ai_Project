@@ -1,0 +1,79 @@
+{
+  "model": "qwen3.5:0.8b",
+  "prompt": "What dish is in the image? Answer with the dish name only, in English.",
+  "warmup_prompt": "Назови блюдо одним словом.",
+  "warmup": {
+    "text": "бургер",
+    "done_reason": "stop",
+    "total_duration": 3382697600,
+    "load_duration": 2973950300,
+    "eval_count": 3,
+    "eval_duration": 13799000,
+    "size": 542386419,
+    "size_vram": 542386419,
+    "elapsed_s": 3.532413800014183,
+    "photo": "burger"
+  },
+  "runs": [
+    {
+      "text": " pasta",
+      "done_reason": "stop",
+      "total_duration": 200428000,
+      "load_duration": 3667500,
+      "eval_count": 2,
+      "eval_duration": 9581000,
+      "size": 542386419,
+      "size_vram": 542386419,
+      "elapsed_s": 0.23591100005432963,
+      "photo": "spaghetti"
+    },
+    {
+      "text": " pepperoni pizza",
+      "done_reason": "stop",
+      "total_duration": 227968700,
+      "load_duration": 4119800,
+      "eval_count": 4,
+      "eval_duration": 17540000,
+      "size": 542386419,
+      "size_vram": 542386419,
+      "elapsed_s": 0.2784061999991536,
+      "photo": "pizza"
+    },
+    {
+      "text": " sushi roll",
+      "done_reason": "stop",
+      "total_duration": 201489400,
+      "load_duration": 3088100,
+      "eval_count": 3,
+      "eval_duration": 16309000,
+      "size": 542386419,
+      "size_vram": 542386419,
+      "elapsed_s": 0.2700378999579698,
+      "photo": "rolls"
+    },
+    {
+      "text": " pancakes",
+      "done_reason": "stop",
+      "total_duration": 208279400,
+      "load_duration": 3085400,
+      "eval_count": 2,
+      "eval_duration": 9511000,
+      "size": 542386419,
+      "size_vram": 542386419,
+      "elapsed_s": 0.2386860999977216,
+      "photo": "pancakes"
+    },
+    {
+      "text": " burger and fries",
+      "done_reason": "stop",
+      "total_duration": 220762500,
+      "load_duration": 3164500,
+      "eval_count": 4,
+      "eval_duration": 17948000,
+      "size": 542386419,
+      "size_vram": 542386419,
+      "elapsed_s": 0.305347100016661,
+      "photo": "burger"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Генерация рецептов по фотографии продуктов — проверка моделей</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="controls">
+    <label for="photo">Фото</label>
+    <select id="photo"></select>
+    <input id="files" type="file" accept="image/jpeg,image/png,image/webp" multiple hidden>
+    <button id="open">Открыть…</button>
+    <label for="model">Модель</label>
+    <select id="model">
+      <optgroup label="Базовые Qwen3.5">
+        <option value="qwen3.5:0.8b">Qwen3.5 0.8B</option>
+        <option value="qwen3.5:2b">Qwen3.5 2B</option>
+        <option value="qwen3.5:4b" selected>Qwen3.5 4B</option>
+      </optgroup>
+      <optgroup label="LoRA и модель сравнения">
+        <option value="qwen3.5:0.8b-lora">Qwen3.5 0.8B + LoRA</option>
+        <option value="qwen3.5:2b-lora">Qwen3.5 2B + LoRA</option>
+        <option value="qwen3.5:9b">Qwen3.5 4B + LoRA</option>
+      </optgroup>
+    </select>
+    <button id="refresh" title="Обновить список моделей" aria-label="Обновить список моделей">↻</button>
+    <button id="run" disabled>Запустить</button>
+  </div>
+  <details class="prompt-editor" open>
+    <summary>Промпт <span id="prompt-state"></span></summary>
+    <div class="prompt-row">
+      <textarea id="prompt" rows="3" aria-label="Промпт для модели" placeholder="Введите запрос к модели"></textarea>
+      <button id="reset-prompt" disabled>Вернуть исходный</button>
+    </div>
+    <label id="judge-option" hidden>
+      <input id="judge" type="checkbox">
+      Оценить через DeepSeek (отправить фото и текст)
+    </label>
+  </details>
+  <div id="status" role="status" hidden></div>
+  <main>
+    <div class="preview"><img id="image" alt="Исходная фотография"></div>
+    <pre id="output" aria-label="Ответ модели" tabindex="0"></pre>
+  </main>
+  <footer id="metrics" aria-label="Метрики модели"></footer>
+</body>
+</html>

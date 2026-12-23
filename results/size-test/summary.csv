@@ -1,0 +1,11 @@
+﻿model,photos,nonempty,limit,median_seconds,median_tokens_per_s,median_gpu_gib,memory_source
+gemma3:4b,5,5,0,3.021,147.6,2.679,Ollama /api/ps
+moondream:1.8b,5,4,0,0.404,372.1,1.153,Ollama /api/ps
+qwen3-vl:2b-instruct,5,5,1,2.007,256.4,1.888,Ollama /api/ps
+qwen3-vl:4b-instruct,5,5,0,2.465,151.3,3.34,Ollama /api/ps
+qwen3.5:0.8b,5,5,0,1.578,251.1,0.505,Ollama /api/ps
+qwen3.5:2b,5,5,0,2.856,205.5,2.198,Ollama /api/ps
+qwen3.5:4b,5,5,0,2.686,154.0,2.92,Ollama /api/ps
+qwen3.5:9b,5,5,0,3.406,101.4,5.214,Ollama /api/ps
+smolvlm:256m,5,5,0,2.028,28.0,0.493,PyTorch CUDA allocated
+smolvlm:500m,5,5,0,8.893,28.2,0.973,PyTorch CUDA allocated

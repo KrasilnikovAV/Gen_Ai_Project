@@ -1,0 +1,91 @@
+{
+  "model": "smolvlm:500m",
+  "prompt": "What dish is in the image? Answer with the dish name only, in English.",
+  "warmup_prompt": "Назови блюдо одним словом.",
+  "warmup": {
+    "text": " Гусить, чтобы не приветствовать игру.",
+    "done_reason": "stop",
+    "load_duration": 0,
+    "eval_count": 30,
+    "eval_duration": 1087806800,
+    "decode_count": 29,
+    "size": 1044948480,
+    "size_vram": 1044948480,
+    "memory_source": "PyTorch CUDA allocated",
+    "total_duration": 1512701700,
+    "elapsed_s": 1.5152406999841332,
+    "photo": "burger"
+  },
+  "runs": [
+    {
+      "text": " Noodle salad.",
+      "done_reason": "stop",
+      "load_duration": 0,
+      "eval_count": 5,
+      "eval_duration": 174172100,
+      "decode_count": 4,
+      "size": 1044948480,
+      "size_vram": 1044948480,
+      "memory_source": "PyTorch CUDA allocated",
+      "total_duration": 533180100,
+      "elapsed_s": 0.5353608999866992,
+      "photo": "spaghetti"
+    },
+    {
+      "text": " Pizza.",
+      "done_reason": "stop",
+      "load_duration": 0,
+      "eval_count": 4,
+      "eval_duration": 124835100,
+      "decode_count": 3,
+      "size": 1044948480,
+      "size_vram": 1044948480,
+      "memory_source": "PyTorch CUDA allocated",
+      "total_duration": 471115700,
+      "elapsed_s": 0.5054534999653697,
+      "photo": "pizza"
+    },
+    {
+      "text": " Sushi.",
+      "done_reason": "stop",
+      "load_duration": 0,
+      "eval_count": 4,
+      "eval_duration": 99837300,
+      "decode_count": 3,
+      "size": 1044948480,
+      "size_vram": 1044948480,
+      "memory_source": "PyTorch CUDA allocated",
+      "total_duration": 457150900,
+      "elapsed_s": 0.45990390004590154,
+      "photo": "rolls"
+    },
+    {
+      "text": " Pancake.",
+      "done_reason": "stop",
+      "load_duration": 0,
+      "eval_count": 4,
+      "eval_duration": 102827900,
+      "decode_count": 3,
+      "size": 1044948480,
+      "size_vram": 1044948480,
+      "memory_source": "PyTorch CUDA allocated",
+      "total_duration": 467626300,
+      "elapsed_s": 0.4911745999706909,
+      "photo": "pancakes"
+    },
+    {
+      "text": " Hamburger.",
+      "done_reason": "stop",
+      "load_duration": 0,
+      "eval_count": 5,
+      "eval_duration": 138349200,
+      "decode_count": 4,
+      "size": 1044948480,
+      "size_vram": 1044948480,
+      "memory_source": "PyTorch CUDA allocated",
+      "total_duration": 498210900,
+      "elapsed_s": 0.5010774000547826,
+      "photo": "burger"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "model": "smolvlm:256m",
+  "prompt": "Если на фото готовое блюдо, определи его и предложи один вероятный рецепт именно этого блюда. Если на фото отдельные продукты, предложи один рецепт из них. Отдели видимые ингредиенты от предполагаемых. Укажи количество ингредиентов, время и шаги приготовления. Ответь на русском языке. Дай один краткий рецепт до 180 слов без дополнительных вариантов и повторов.",
+  "warmup": {
+    "text": " Объяснители игроки.",
+    "done_reason": "stop",
+    "load_duration": 6312272100,
+    "eval_count": 19,
+    "eval_duration": 689324100,
+    "decode_count": 18,
+    "size": 529558528,
+    "size_vram": 529558528,
+    "memory_source": "PyTorch CUDA allocated",
+    "total_duration": 8330930600,
+    "elapsed_s": 8.333840599982068,
+    "photo": "burger"
+  },
+  "runs": [
+    {
+      "text": " Вот текст: Текст назначения: Забый все матче. Профессиональный автобислав за 5 маслов. Автокритут из них.",
+      "done_reason": "stop",
+      "load_duration": 0,
+      "eval_count": 85,
+      "eval_duration": 2911546400,
+      "decode_count": 84,
+      "size": 529558528,
+      "size_vram": 529558528,
+      "memory_source": "PyTorch CUDA allocated",
+      "total_duration": 3290031900,
+      "elapsed_s": 3.292382700019516,
+      "photo": "spaghetti"
+    },
+    {
+      "text": " This pizza is very delicious and it looks like a slice of pepperoni, onion, cheese pizza. It has tomato sauce to the side which adds flavor. The meat inside is perfectly cooked with cheese that was melted in the oven.",
+      "done_reason": "stop",
+      "load_duration": 0,
+      "eval_count": 47,
+      "eval_duration": 1655686700,
+      "decode_count": 46,
+      "size": 529558528,
+      "size_vram": 529558528,
+      "memory_source": "PyTorch CUDA allocated",
+      "total_duration": 2017575400,
+      "elapsed_s": 2.0275005999719724,
+      "photo": "pizza"
+    },
+    {
+      "text": " Вот текст песни: \"Макрославная мать\" (Russian).",
+      "done_reason": "stop",
+      "load_duration": 0,
+      "eval_count": 32,
+      "eval_duration": 1105358000,
+      "decode_count": 31,
+      "size": 529558528,
+      "size_vram": 529558528,
+      "memory_source": "PyTorch CUDA allocated",
+      "total_duration": 1528958000,
+      "elapsed_s": 1.5320427999831736,
+      "photo": "rolls"
+    },
+    {
+      "text": " This dish is a stack of pancakes topped with caramel and strawberry slices on top.",
+      "done_reason": "stop",
+      "load_duration": 0,
+      "eval_count": 17,
+      "eval_duration": 548266700,
+      "decode_count": 16,
+      "size": 529558528,
+      "size_vram": 529558528,
+      "memory_source": "PyTorch CUDA allocated",
+      "total_duration": 952515200,
+      "elapsed_s": 0.9690605000359938,
+      "photo": "pancakes"
+    },
+    {
+      "text": " This image shows a plate on which there are french fries and a burger with meat and cheese on it. The burger is partially cut up into pieces. There are also some chips in the bottom of the plate. The fries appear to be fresh and crisp, suggesting they have been cooked properly. On the left side of the plate, there's a fork and a knife, indicating that this might be an appetizer or main course. The background appears blurry but contains other items like plates, bowls, and possibly food items. \n\nThe setting seems casual, as indicated by the lack of any specific objects or people in the immediate vicinity. It conveys a relaxed dining atmosphere. The food looks well-prepared, likely prepared for eating. The presence of the burger suggests it may be part of a meal shared among friends or family.\n\nTo summarize, the image captures the basic elements of a typical dining experience at a restaurant, including the type of food served (French fries), the preparation method, and the overall ambiance conveyed through the visible elements.",
+      "done_reason": "stop",
+      "load_duration": 0,
+      "eval_count": 214,
+      "eval_duration": 7654329300,
+      "decode_count": 213,
+      "size": 529558528,
+      "size_vram": 529558528,
+      "memory_source": "PyTorch CUDA allocated",
+      "total_duration": 8019407900,
+      "elapsed_s": 8.022570900036953,
+      "photo": "burger"
+    }
+  ]
+}
